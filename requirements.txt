@@ -1,0 +1,29 @@
+# Core RAG dependencies
+faiss-cpu
+rank-bm25
+sentence-transformers
+numpy
+tqdm
+
+# Local embedding + reranker
+torch
+transformers
+
+# PDF / OCR / Audio (your original stack)
+pypdf
+pytesseract
+Pillow
+PyMuPDF
+pydub
+whisper
+
+# LLM API
+openai
+
+# Utilities
+requests
+python-dotenv
+
+# Optional server (if you want to run FastAPI)
+fastapi
+uvicorn[standard]

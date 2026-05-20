@@ -1,0 +1,23 @@
+# Core utilities
+tqdm==4.66.4
+numpy==1.26.4
+
+# Audio processing
+pydub==0.25.1
+whisper==1.1.10
+
+# PDF processing
+pypdf==4.2.0
+pytesseract==0.3.10
+Pillow==10.3.0
+PyMuPDF==1.24.1
+
+# Embeddings + Vector DB
+chromadb==0.5.3
+sentence-transformers==2.6.0
+
+# OpenAI API
+openai>=1.0.0
+
+# Optional: environment variable support
+python-dotenv==1.0.1

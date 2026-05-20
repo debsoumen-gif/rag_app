@@ -1,0 +1,60 @@
+# Ignore virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Raw ingestion files (DO NOT TRACK)
+ingestion/data/audio/
+ingestion/data/pdf/
+data/audio/
+data/pdf/
+
+# Large raw file types
+*.mp3
+*.wav
+*.m4a
+
+# Allow PDFs inside transcripts
+!data/transcripts_text/**/*.pdf
+!data/transcripts_audio_converted/**/*.pdf
+
+# Old or unused vector DBs
+data/chroma_db_old/
+data/duplicates/
+
+# DO NOT ignore your RAG data or FAISS index
+!vector_store/
+!vector_store/faiss.index
+!vector_store/metadata.pkl
+
+# DO NOT ignore your transcripts
+!data/transcripts_text/
+!data/transcripts_audio_converted/
+
+# DO NOT ignore your code
+!*.py
+
+# Allow JSON, TXT, PKL, YAML, etc.
+!*.json
+!*.txt
+!*.pkl
+!*.yaml
+!*.yml

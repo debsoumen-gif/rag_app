@@ -1,0 +1,21 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ffmpeg \
+    tesseract-ocr \
+    libgl1 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+ENV SLACK_WEBHOOK_URL=""
+ENV DISCORD_WEBHOOK_URL=""
+
+VOLUME ["/app/data", "/app/logs", "/app/backups", "/app/state"]
+
+CMD ["python", "ingest_all.py"]
